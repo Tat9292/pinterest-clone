@@ -10,7 +10,7 @@ function twigs(side: 1 | -1) {
     const t = i / 45;
     const foot = 600 - side * (560 - t * 210 + (rand() - 0.5) * 26);
     const height = 250 + Math.sin(t * Math.PI) * 170 + rand() * 60;
-    const lean = side * (30 + t * 90 + rand() * 70);
+    const lean = side * (30 + t * 34 + rand() * 58);
     const y = 470 + rand() * 14;
     return {
       d: `M${foot.toFixed(1)} ${y.toFixed(1)}q${(-side * 26 + (rand() - 0.5) * 30).toFixed(1)} ${(-height * 0.6).toFixed(1)} ${lean.toFixed(1)} ${(-height).toFixed(1)}`,
